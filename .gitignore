@@ -1,0 +1,120 @@
+# ========================
+# 🌍 Global ignores
+# ========================
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.*.local
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+
+# ========================
+# ⚙️ Backend (Express / Node)
+# ========================
+server/node_modules/
+server/.env
+server/.env.local
+server/.env.*.local
+server/logs/
+server/coverage/
+server/tmp/
+server/uploads/
+server/*.pid
+server/*.seed
+server/.DS_Store
+
+# MongoDB / Database
+*.db
+*.sqlite
+*.sqlite3
+dump/
+data/
+*.rdb
+
+# Security keys or SSL files
+*.pem
+*.key
+*.crt
+*.csr
+
+# ========================
+# 💻 Frontend (Vite / React)
+# ========================
+client/node_modules/
+client/dist/
+client/.env
+client/.env.local
+client/.env.development.local
+client/.env.production.local
+client/.env.test.local
+
+# Build outputs
+client/.vite/
+client/.cache/
+client/out/
+client/coverage/
+client/npm-debug.log*
+
+# ========================
+# 🧪 Testing & temporary files
+# ========================
+coverage/
+*.tgz
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+tmp/
+.cache/
+.cache-loader/
+reports/
+__pycache__/
+__tests__/__snapshots__/
+*.spec.js
+*.spec.ts
+*.test.js
+*.test.ts
+
+# ========================
+# 🔒 Sensitive / private data
+# ========================
+# Do not commit JWT secrets, private keys, database credentials, etc.
+secrets.json
+config/*.secret.*
+*.pem
+*.key
+*.pfx
+*.crt
+
+# ========================
+# 🚀 OS / Editor files
+# ========================
+.DS_Store
+*.sublime-workspace
+*.sublime-project
+*.code-workspace
+*.iml
+*.idea/
+.vscode/
+*.sw?
+
+# ========================
+# 🐳 Docker / deployment (if used)
+# ========================
+docker-compose.override.yml
+*.env.docker
+*.env.production
+*.env.staging
+Dockerfile.local
